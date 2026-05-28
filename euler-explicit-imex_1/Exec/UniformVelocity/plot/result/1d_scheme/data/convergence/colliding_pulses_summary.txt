@@ -1,0 +1,21 @@
+Table: Colliding-pulses time-step summary
+(Iampietro et al. 2020; M_ref=1/11, domain [-22,22] periodic, N=400, CFL=0.4)
+
+Stage     Scheme           t_final     Steps
+--------------------------------------------
+early     Godunov-HLLC      0.3780      1258
+early     IMEX-DK-1         0.3780       134
+early     IMEX-MK-1         0.3780       134
+
+late      Godunov-HLLC      0.8410      2788
+late      IMEX-DK-1         0.8410       253
+late      IMEX-MK-1         0.8410       253
+
+Speedup (vs Godunov-HLLC):
+
+  early: IMEX-DK-1 -> 9.39x
+  early: IMEX-MK-1 -> 9.39x
+
+  late: IMEX-DK-1 -> 11.02x
+  late: IMEX-MK-1 -> 11.02x
+

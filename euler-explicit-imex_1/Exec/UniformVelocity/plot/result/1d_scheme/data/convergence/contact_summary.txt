@@ -1,0 +1,29 @@
+Table: Contact-discontinuity pressure sweep
+(Initial: rhoL=1, rhoR=0.1, u=1 uniform, p uniform; N=400, CFL=0.4, t_end=0.4)
+Contact width = number of cells where rho between 0.95*rhoR and 0.95*rhoL.
+
+pressure    Scheme           t_final   Steps   contact_width        min(p)        max(p)
+----------------------------------------------------------------------------------------
+p1          Godunov-HLLC      0.4000    1897              59  1.000000e+00  1.000000e+00
+p1          IMEX-DK-1         0.4000     411              56  1.000000e+00  1.000000e+00
+p1          IMEX-MK-1         0.4000     411              56  1.000000e+00  1.000000e+00
+
+p1e3        Godunov-HLLC      0.4000   47724              60  1.000000e+03  1.000000e+03
+p1e3        IMEX-DK-1         0.4000     444              56  1.000000e+03  1.000000e+03
+p1e3        IMEX-MK-1         0.4000     444              56  1.000000e+03  1.000000e+03
+
+p1e5        Godunov-HLLC      0.4000  473630              60  1.000000e+05  1.000000e+05
+p1e5        IMEX-DK-1         0.4000     468              56  1.000000e+05  1.000000e+05
+p1e5        IMEX-MK-1         0.4000     468              56  1.000000e+05  1.000000e+05
+
+Speedup (vs Godunov-HLLC):
+
+  p1: IMEX-DK-1 -> 4.6x faster
+  p1: IMEX-MK-1 -> 4.6x faster
+
+  p1e3: IMEX-DK-1 -> 107.5x faster
+  p1e3: IMEX-MK-1 -> 107.5x faster
+
+  p1e5: IMEX-DK-1 -> 1012.0x faster
+  p1e5: IMEX-MK-1 -> 1012.0x faster
+

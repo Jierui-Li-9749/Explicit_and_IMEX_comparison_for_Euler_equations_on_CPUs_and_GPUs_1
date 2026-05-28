@@ -1,0 +1,21 @@
+Table: Boscheri 5.3 shock tube performance summary
+(Initial: rho=1, u=0; pL=1+eps, pR=1; N=500, CFL=0.4)
+
+eps       Scheme           t_final   Steps          min(p)          max(p)          p_jump
+------------------------------------------------------------------------------------------
+0.01      Godunov-HLLC      0.0100     150    1.000000e+00    1.010000e+00      1.0000e-02
+0.01      IMEX-DK-1         0.0100      32    1.000000e+00    1.010000e+00      1.0000e-02
+0.01      IMEX-MK-1         0.0100      32    1.000000e+00    1.010000e+00      1.0000e-02
+
+0.0001    Godunov-HLLC      0.0010     148    1.000000e+00    1.000100e+00      1.0000e-04
+0.0001    IMEX-DK-1         0.0010      32    1.000000e+00    1.000100e+00      1.0000e-04
+0.0001    IMEX-MK-1         0.0010      32    1.000000e+00    1.000100e+00      1.0000e-04
+
+Speedup (vs Godunov-HLLC):
+
+  eps=0.01: IMEX-DK-1 -> 4.7x faster
+  eps=0.01: IMEX-MK-1 -> 4.7x faster
+
+  eps=0.0001: IMEX-DK-1 -> 4.6x faster
+  eps=0.0001: IMEX-MK-1 -> 4.6x faster
+

@@ -1,0 +1,35 @@
+Table: Riemann tests time-step summary
+(Domain [0,1], N=400, CFL=0.4, transmissive BCs)
+
+Test      Scheme           t_final     Steps
+--------------------------------------------
+sod       Godunov-HLLC      0.2500       545
+sod       IMEX-DK-1         0.2500       236
+sod       IMEX-MK-1         0.2500       236
+
+lax       Godunov-HLLC      0.1400       659
+lax       IMEX-DK-1         0.1400       222
+lax       IMEX-MK-1         0.1400       222
+
+toro3     Godunov-HLLC      0.0120       641
+toro3     IMEX-DK-1         0.0120       244
+toro3     IMEX-MK-1         0.0120       244
+
+toro4     Godunov-HLLC      0.0350       591
+toro4     IMEX-DK-1         0.0350       225
+toro4     IMEX-MK-1         0.0350       225
+
+Speedup (vs Godunov-HLLC):
+
+  sod: IMEX-DK-1 -> 2.31x
+  sod: IMEX-MK-1 -> 2.31x
+
+  lax: IMEX-DK-1 -> 2.97x
+  lax: IMEX-MK-1 -> 2.97x
+
+  toro3: IMEX-DK-1 -> 2.63x
+  toro3: IMEX-MK-1 -> 2.63x
+
+  toro4: IMEX-DK-1 -> 2.63x
+  toro4: IMEX-MK-1 -> 2.63x
+

@@ -1,0 +1,29 @@
+max_step  = 1000000
+stop_time = 0.378
+
+geometry.is_periodic = 1
+geometry.coord_sys   = 0
+geometry.prob_lo     = -22.0
+geometry.prob_hi     =  22.0
+amr.n_cell           = 2000
+amr.max_grid_size    = 2000
+amr.max_level        = 0
+amr.regrid_int       = 1000000
+amr.blocking_factor  = 4
+amr.v                = 0
+amr.plot_file        = plt
+amr.plot_int         = -1
+amr.check_int        = -1
+amr.checkpoint_files_output = 0
+adv.cfl       = 0.4
+adv.scheme    = godunov
+adv.do_reflux = 0
+adv.v         = 0
+prob.case    = colliding_pulses
+prob.epsilon = 0.011570247933884297
+prob.M_ref   = 0.0909090909
+prob.rho0    = 0.955
+prob.rho1    = 2.0
+prob.p0      = 1.0
+prob.p1      = 2.8
+
